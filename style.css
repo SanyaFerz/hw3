@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "Verdana-Bold";
+  src: url(./fonts/Verdana-Bold.ttf);
+}
+@font-face {
+  font-family: "Verdana-Regular";
+  src: url(./fonts/Verdana-Regular.ttf);
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  background-image: url(./image/background.svg);
+  background-size: 100%;
+  color: #fff;
+  font-family: "Verdana-Regular", sans-serif;
+  margin: 0 auto;
+}
+header {
+  margin: 0 auto;
+  padding: 50px 0px;
+  width: 1070px;
+  overflow: hidden;
+}
+.logo-img {
+  height: 45px;
+  width: 45px;
+  background-image: url(./image/logo.svg);
+  float: left;
+}
+
+.logo-img:hover {
+  background-image: url(./image/logo1.png);
+}
+.logo-text {
+  color: #fff;
+  width: 1355px;
+  max-width: 165px;
+  font-size: 18px;
+  font-family: "Verdana-Bold", sans-serif;
+  float: left;
+}
+.logo-text:hover {
+  color: #f26522;
+}
+
+.logo__text--large {
+  font-size: 29px;
+  padding-left: 15px;
+}
+.logo-text a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #fff;
+}
+.logo__text--secondary {
+  padding-left: 15px;
+}
+.contact {
+  float: right;
+  max-width: 242px;
+  line-height: 1.5;
+}
+.contact a {
+  float: right;
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+}
+
+
+.tour-grid {
+  display: block;
+  width: 100%;
+  max-width: 1059px;
+  margin: 0 auto;
+  overflow: hidden; 
+}
+
+.tour-card {
+  width: 309px;
+  height: auto;
+  text-align: center;
+  margin: 0 66px 56px 0;
+  float: left;
+  position: relative;
+}
+.tour-card:last-child {
+  margin: 0;
+}
+.tour-card__image-wrapper {
+  position: relative; 
+  overflow: hidden; 
+  border: 2px solid;
+  border-image: linear-gradient(0deg, black, white) 50;
+  margin-bottom: 21px;
+}
+
+.tour-card__image {
+  width: 100%;
+  display: block;
+}
+
+.tour-card__overlay {
+  color: #fff;
+  width: 100%;
+  background-color: #f26522;
+  padding: 22px 38px 23px 22px;
+  text-decoration: none;
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  
+  opacity: 0;
+  transform: translateY(100%);
+  pointer-events: none;
+  
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
+
+.tour-card:hover .tour-card__overlay {
+  opacity: 1;
+  transform: translateY(0); 
+  pointer-events: auto;
+}
+
+.tour-card__title {
+  width: 100%;
+  margin-bottom: 56px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.tour-card:hover .tour-card__title {
+  color: #f26522;
+}
+
+.tour-card__price {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  float: left;
+  font-size: 10px;
+}
+.tour-card__price-amount {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  font-size: 20px;
+}
+.tour-card__view-details {
+  padding-top: 10px;
+  display: block;
+  text-decoration: none;
+  float: right;
+  font-size: 14px;
+}
+.tour-card__view-text {
+  color: #fff;
+  text-decoration: none;
+  float: right;
+}
+.tour-card__view-arrow {
+  text-decoration: none;
+  color: #fff;
+  float: right;
+  padding-left: 20px;
+}
+
+footer {
+  padding: 5px 0 20px;
+  font-size: 12px;
+  clear: both;
+  text-align: center;
+}
